@@ -38,3 +38,9 @@ This section supplements the maintainer-authored README above; it does not repla
 - Detecting drought signals from falling reservoir levels
 - Identifying flood anomalies after unusually heavy rainfall
 - Tracking coastal sea-level changes over time
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
