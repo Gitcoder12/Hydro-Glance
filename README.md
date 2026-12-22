@@ -44,3 +44,17 @@ This section supplements the maintainer-authored README above; it does not repla
 ## Repository navigation
 
 [Alphabetical file index](FILE_INDEX.md)
+
+## Engineering magazines & research journals
+
+**Science and engineering magazines**
+- [New Scientist](https://www.newscientist.com/) — water, climate and environmental science.
+- [Scientific American](https://www.scientificamerican.com/) — climate, earth systems and scientific context.
+- [IEEE Spectrum](https://spectrum.ieee.org/) — sensing, remote monitoring and applied computing.
+
+**Peer-reviewed research**
+- [Water Resources Research](https://agupubs.onlinelibrary.wiley.com/journal/19447973) — hydrology and water systems.
+- [Journal of Hydrology](https://www.sciencedirect.com/journal/journal-of-hydrology) — hydrological processes and modelling.
+- [Remote Sensing of Environment](https://www.sciencedirect.com/journal/remote-sensing-of-environment) — environmental observation from remote sensing.
+
+**Evidence rule:** preserve sensor/source provenance, units, spatial resolution, timestamps, uncertainty and validation against ground observations. Alerts are not official forecasts or emergency instructions.
