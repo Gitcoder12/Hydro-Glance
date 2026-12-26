@@ -6,7 +6,11 @@ A proposed water-monitoring system that would help people notice unusual changes
 
 ## Current status
 
-Concept-stage; no runnable water monitoring system exists.
+Concept-stage; no runnable water monitoring system exists yet. Repository documentation and governance integrity checks can be verified locally with:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
 
 ## Proposed first version
 
@@ -22,4 +26,4 @@ Do not claim that the project predicts disasters or can replace official flood w
 
 ## Contributing
 
-See FEATURE_UPGRADE_PLAN.md and CONTRIBUTING.md.
+See [`FEATURE_UPGRADE_PLAN.md`](FEATURE_UPGRADE_PLAN.md), [`CONTRIBUTING.md`](CONTRIBUTING.md), [`ACTIVITY_LOG.md`](ACTIVITY_LOG.md), [`COMPANY_FIT.md`](COMPANY_FIT.md), and [`MODEL_AUDIT_ROUTER.md`](MODEL_AUDIT_ROUTER.md).
